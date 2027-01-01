@@ -12,10 +12,10 @@
 
 A filing can amend a subsection, cite its parent rule and reference several other provisions, all in one paragraph. The database often describes those same rules differently. I structured the handoffs between agents so each provision retained its place in the rule hierarchy and its role in the filing through matching and review.
 
-![Three Gemini 2.5 Pro agents with Python, FastAPI and MCP, Streamlit for audit and review, Polars for data processing and SQLite for reference records](assets/branches.svg)
+![Three Gemini 2.5 Pro agents with Python, FastAPI, AWS EC2, LangChain, MCP, Polars, a vector database and Streamlit](assets/branches.svg)
 
 - **Extract and tag.** I converted unstructured PDFs into a parent filing record and linked rule records. The parent captured update type, filing and release dates, material change, document type, document ID and industry. For each provision, I preserved the section hierarchy and distinguished amendments from references.
-- **Resolve citations.** Using Python, Polars and SQLite, I matched provisions by regulatory code, section and subsection before ranking candidates by title. That kept a similar title from outweighing a conflicting section number.
+- **Resolve citations.** Using Python and Polars, I matched provisions by regulatory code, section and subsection before ranking candidates by title. That kept a similar title from outweighing a conflicting section number.
 - **Make decisions auditable.** I built a Streamlit review interface so reviewers could compare the extracted citation with the proposed database match, inspect why a rule was excluded and check rule coverage for each filing.
 
 <a name="portfolio" id="portfolio"></a>
