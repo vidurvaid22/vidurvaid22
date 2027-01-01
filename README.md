@@ -45,16 +45,18 @@ Which repository got most of your attention this year? Enter a GitHub username t
 
 **[Try GitWrapped ↗](https://gitwrapped-sepia.vercel.app/)**
 
----
+![Earlier Experience & Education](assets/background.svg)
 
-### Earlier experience
+### Solytics Partners · Software Engineering Intern
 
-**Solytics Partners · Software Engineering Intern**
-
-- Improved data processing efficiency by **22%** by migrating Pandas ETL workflows to distributed PySpark pipelines.
+- Improved data processing efficiency by **22%** by moving Pandas ETL workflows to distributed PySpark pipelines.
 - Increased frontend test coverage by **36%** with Jest tests for React rendering, state changes and asynchronous API calls.
 
-**Rutgers University · IT Support Analyst**  
-Provided technical support and troubleshooting for the university’s IPO Surplus team.
+### Rutgers University · IT Support Analyst
 
-**Rutgers University–New Brunswick** · Computer Science · Economics minor
+Provided technical support and troubleshooting for the IPO Surplus team.
+
+### Education
+
+**Rutgers University–New Brunswick** · May 2026  
+B.A. in Computer Science · Minor in Economics
