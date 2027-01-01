@@ -1,6 +1,6 @@
 ![Vidur Vaid · Software Engineering and Applied AI](assets/vidur.svg)
 
-<p align="center"><a href="assets/resume.pdf"><strong>Resume</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/vidur-vaid-94142622b/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp; <a href="#portfolio"><strong>Portfolio</strong></a></p>
+<p align="center"><a href="assets/resume.pdf"><strong>Resume</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/vidur-vaid-94142622b/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp; <a href="https://vidurvaid.vercel.app/"><strong>Portfolio</strong></a></p>
 
 ![Wolters Kluwer · Financial & Corporate Compliance](assets/wk.svg)
 
