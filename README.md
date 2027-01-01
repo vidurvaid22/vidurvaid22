@@ -1,5 +1,7 @@
 ![Vidur Vaid · Software Engineering and Applied AI](assets/vidur.svg)
 
+<p align="center"><a href="assets/resume.pdf"><strong>Resume</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/vidur-vaid-94142622b/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp; <a href="#portfolio"><strong>Portfolio</strong></a></p>
+
 ![Wolters Kluwer · Financial & Corporate Compliance](assets/wk.svg)
 
 **Data Science Intern** &nbsp; / &nbsp; New York &nbsp; / &nbsp; 5 months
@@ -15,6 +17,8 @@ A filing can amend a subsection, cite its parent rule and reference several othe
 - **Extract and tag.** I converted unstructured PDFs into a parent filing record and linked rule records. The parent captured update type, filing and release dates, material change, document type, document ID and industry. For each provision, I preserved the section hierarchy and distinguished amendments from references.
 - **Resolve citations.** Using Python, Polars and SQLite, I matched provisions by regulatory code, section and subsection before ranking candidates by title. That kept a similar title from outweighing a conflicting section number.
 - **Make decisions auditable.** I built a Streamlit review interface so reviewers could compare the extracted citation with the proposed database match, inspect why a rule was excluded and check rule coverage for each filing.
+
+<a name="portfolio" id="portfolio"></a>
 
 ![Featured builds](assets/projects.svg)
 
@@ -43,5 +47,14 @@ Which repository got most of your attention this year? Enter a GitHub username t
 
 ---
 
-**Rutgers University–New Brunswick** · Computer Science · Economics minor  
-Previously a Software Engineering Intern at **Solytics Partners**, where I migrated data processing jobs from Pandas to PySpark.
+### Earlier experience
+
+**Solytics Partners · Software Engineering Intern**
+
+- Improved data processing efficiency by **22%** by migrating Pandas ETL workflows to distributed PySpark pipelines.
+- Increased frontend test coverage by **36%** with Jest tests for React rendering, state changes and asynchronous API calls.
+
+**Rutgers University · IT Support Analyst**  
+Provided technical support and troubleshooting for the university’s IPO Surplus team.
+
+**Rutgers University–New Brunswick** · Computer Science · Economics minor
